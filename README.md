@@ -2,7 +2,7 @@
 
 Module web interactif en français qui explore les liens entre les arts plastiques et le développement psychosociomoteur des apprenants.
 
-**Démo en ligne :** [Ouvrir le module](COLLER_LE_LIEN_NETLIFY)
+**Démo en ligne :** [Ouvrir le module]([COLLER_LE_LIEN_NETLIFY](https://education-plastique.netlify.app/co/module.html))
 
 ## Outils utilisés
 | Besoin | Outil |
